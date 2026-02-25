@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1096426807193",
+    "project_id": "seetelscope",
+    "storage_bucket": "seetelscope.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096426807193:android:4390b1b1f7b7d298813d08",
+        "android_client_info": {
+          "package_name": "com.example.telescope_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb0WzZylh6ESn1Ias6TtZy2CjUepq7Xb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
